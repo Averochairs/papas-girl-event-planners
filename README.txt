@@ -1,0 +1,1 @@
+PAPA'S GIRL WEBSITE\nOpen index.html in a browser. Keep the assets folder beside it.\nReplace YOUR-EMAIL@example.com, add the correct phone/social details, and adjust location if needed.\nLogo background has been made transparent.\n
